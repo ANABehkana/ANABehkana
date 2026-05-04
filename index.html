@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ANA Behkana | The Luxury Ritual</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Montserrat:wght@100;300;400;600&family=Amiri:ital@1&family=Cairo:wght@200;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <section class="hero-bg">
+      <!-- الفيديو -->
+      <video autoplay loop muted playsinline class="hero-video">
+        <source src="111.mp4" type="video/mp4" />
+      </video>
+
+      <!-- طبقة التعتيم -->
+      <div class="hero-overlay"></div>
+
+      <!-- محتواك (النص) -->
+      <div class="reveal-up text-center text-white">
+        <h1 class="font-serif text-6xl">The Art of
+            Being You</h1>
+        <p class="font-cairo text-xl mt-4">   جمالُك، حكايتنا </p>
+      </div>
+    </section>
+    <style>
+      :root {
+        --gold: #c19a5b;
+        --black: #0a0a0a;
+        --cream: #f9f7f2;
+      }
+      body {
+        background-color: var(--cream);
+        color: var(--black);
+        font-family: "Montserrat", sans-serif;
+      }
+      .font-serif {
+        font-family: "Bodoni Moda", serif;
+      }
+      .font-arabic {
+        font-family: "Amiri", serif;
+      }
+      .font-cairo {
+        font-family: "Cairo", sans-serif;
+      }
+
+      /* التعديل هنا في الـ Hero Styling */
+      .hero-bg {
+        position: relative; /* ضروري عشان العناصر داخلها تترتب صح */
+        height: 100vh;
+        overflow: hidden; /* عشان الفيديو ما يطلع برا حدود القسم */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      /* كلاس جديد لطبقة التعتيم فوق الفيديو */
+      .hero-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+        z-index: 1; /* فوق الفيديو وتحت النص */
+      }
+
+      /* تنسيق الفيديو ليكون خلفية كاملة */
+      .hero-video {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 0; /* في آخر طبقة تحت */
+      }
+
+      .arabic-stroke {
+        -webkit-text-stroke: 1px rgba(193, 154, 91, 0.3);
+        color: transparent;
+        font-size: 8vw;
+        position: absolute;
+        z-index: 2; /* تأكدت إنه فوق التعتيم */
+      }
+
+      .reveal-up {
+        animation: revealUp 1.5s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+        position: relative;
+        z-index: 3; /* النص في أعلى طبقة عشان يظهر بوضوح */
+      }
+
+      @keyframes revealUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body class="antialiased">
+    <!-- Navbar -->
+    <nav
+      class="fixed top-0 w-full z-50 p-8 flex justify-between items-center text-white mix-blend-difference"
+    >
+      <div class="font-serif italic text-2xl tracking-tighter">ANA Behkana</div>
+      <div
+        class="hidden md:flex space-x-12 text-[10px] tracking-[0.4em] uppercase font-light"
+      >
+        <a href="#about" class="hover:text-gold transition">The Salon</a>
+        <a href="#rituals" class="hover:text-gold transition">Rituals</a>
+        <a href="#contact" class="hover:text-gold transition">Contact</a>
+      </div>
+      <div
+        class="font-cairo text-sm font-light tracking-widest border-l pl-4 border-gold/30"
+      >
+        انا بهكانة
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    
+
+      <!-- Arabic Background Calligraphy Decor -->
+      <div
+        class="absolute bottom-10 right-[-5%] font-arabic arabic-stroke opacity-20 rotate-[-5deg] hidden lg:block"
+      >
+        فخامة الاسترخاء
+      </div>
+    </section>
+
+    <!-- Content Split Section -->
+    <section id="about" class="py-32 px-6">
+      <div
+        class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-24 items-center"
+      >
+        <div class="relative">
+          <div class="reveal-img h-[600px] w-full shadow-2xl overflow-hidden">
+            <!-- صورة لمرفق سبا فاخر ونظيف -->
+            <img src="11.jpeg" class="w-full h-full object-cover" />
+          </div>
+          <div
+            class="absolute -bottom-10 -right-10 bg-black text-white p-12 hidden md:block"
+          >
+            <h3 class="font-cairo text-xl mb-2">عناية فائقة</h3>
+            <p
+              class="text-[9px] text-gray-400 tracking-[0.3em] uppercase leading-relaxed"
+            >
+              Exquisite care for <br />
+              the modern soul.
+            </p>
+          </div>
+        </div>
+
+        <div class="space-y-8">
+          <span class="text-gold text-xs tracking-widest font-bold uppercase"
+            >Our Legacy</span
+          >
+          <h2 class="font-serif text-5xl md:text-6xl italic leading-tight">
+            Beyond <br />
+            Traditional Beauty.
+          </h2>
+          <p class="text-gray-500 font-light leading-relaxed text-sm">
+            Located in the heart of Riyadh, Maison Behkana is a bespoke
+            sanctuary designed for women who seek more than just a treatment. We
+            offer a holistic journey where luxury meets wellness.
+          </p>
+          <div class="pt-6">
+            <p class="font-cairo text-lg text-black mb-4">
+              في انا بهكانا، نؤمن أن الجمال يبدأ من الداخل.
+            </p>
+            <a
+              href="#"
+              class="text-[10px] tracking-[0.4em] border-b border-black pb-2 uppercase inline-block hover:text-gold hover:border-gold transition"
+              >Explore the Sanctuary</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Width Feature Image -->
+    <section
+      class="h-[70vh] relative overflow-hidden flex items-center justify-center"
+    >
+      <img
+        src="14.png"
+        class="absolute inset-0 w-full h-full object-cover grayscale opacity-60"
+      />
+      <div class="relative text-center">
+        <h2 class="font-serif italic text-5xl md:text-7xl mb-4">
+          Signature Senses
+        </h2>
+        <p class="font-cairo text-xl text-gold">تجربة توقظ الحواس</p>
+      </div>
+    </section>
+    <!-- الخدمات - The Rituals Menu -->
+    <section id="rituals" class="py-32 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <!-- العنوان -->
+        <div
+          class="flex flex-col md:flex-row justify-between items-end mb-20 gap-6"
+        >
+          <div class="reveal-up">
+            <span
+              class="text-gold text-[10px] tracking-[0.5em] uppercase block mb-4"
+              >The Selection</span
+            >
+            <h2 class="font-serif italic text-5xl md:text-7xl">
+              Curated Rituals
+            </h2>
+          </div>
+          <div class="text-right font-cairo">
+            <p class="text-gold text-sm tracking-widest uppercase mb-2">
+              قائمة الخدمات
+            </p>
+            <p class="text-gray-400 text-[10px] uppercase tracking-[0.3em]">
+              Excellence in every detail
+            </p>
+          </div>
+        </div>
+
+        <!-- شبكة الخدمات -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-24">
+          <!-- Service 1: Hair -->
+          <div class="group cursor-pointer">
+            <div class="relative overflow-hidden mb-8 aspect-[16/9]">
+              <img
+                src="https://images.pexels.com/photos/3997379/pexels-photo-3997379.jpeg"
+                class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-1000"
+                class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-1000"
+              />
+            </div>
+            <div
+              class="flex justify-between items-start border-b border-gray-100 pb-6"
+            >
+              <div>
+                <h3 class="font-serif text-3xl italic mb-2">Pedicure Ritual</h3>
+                <p class="font-cairo text-gray-500 text-sm">
+                  عناية فائقة وتدليل للأقدام يمنحكِ شعوراً بالخفة والراحة
+                </p>
+              </div>
+              <div class="text-right">
+                <span class="text-gold font-serif italic text-xl">01</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 2: Bath -->
+          <div class="group cursor-pointer md:mt-20">
+            <div class="relative overflow-hidden mb-8 aspect-[16/9]">
+              <img
+                src="12.jpg"
+                class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-1000"
+              />
+            </div>
+            <div
+              class="flex justify-between items-start border-b border-gray-100 pb-6"
+            >
+              <div>
+                <h3 class="font-serif text-3xl italic mb-2">
+                  Eyebrow Beautification
+                </h3>
+                <p class="font-cairo text-gray-500 text-sm">
+                  رسم وتحديد الحواجب بأسلوب فني يبرز جمال ملامحكِ الطبيعية
+                </p>
+              </div>
+              <div class="text-right">
+                <span class="text-gold font-serif italic text-xl">02</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 3: Skin -->
+          <div class="group cursor-pointer">
+            <div class="relative overflow-hidden mb-8 aspect-[16/9]">
+              <img
+                src="https://images.pexels.com/photos/3762871/pexels-photo-3762871.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-1000"
+              />
+            </div>
+            <div
+              class="flex justify-between items-start border-b border-gray-100 pb-6"
+            >
+              <div>
+                <h3 class="font-serif text-3xl italic mb-2">
+                  Make-up Services
+                </h3>
+                <p class="font-cairo text-gray-500 text-sm">
+                  علاجات الوجه العميقة لاستعادة النضارة الفورية.
+                </p>
+              </div>
+              <div class="text-right">
+                <span class="text-gold font-serif italic text-xl">03</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 4: Nails -->
+          <div class="group cursor-pointer md:mt-20">
+            <div class="relative overflow-hidden mb-8 aspect-[16/9]">
+              <img
+                src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?q=80&w=2070&auto=format&fit=crop"
+                class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-1000"
+              />
+            </div>
+            <div
+              class="flex justify-between items-start border-b border-gray-100 pb-6"
+            >
+              <div>
+                <h3 class="font-serif text-3xl italic mb-2">Massage Therapy</h3>
+                <p class="font-cairo text-gray-500 text-sm">
+                  رحلة عميقة للاسترخاء العضلي والذهني تحت أيدي خبيراتنا
+                </p>
+              </div>
+              <div class="text-right">
+                <span class="text-gold font-serif italic text-xl">04</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- زر عرض الكل -->
+        <div class="mt-24 text-center">
+          <a
+            href="#"
+            class="inline-block border border-black px-16 py-5 text-[10px] tracking-[0.5em] uppercase hover:bg-black hover:text-white transition-all duration-500"
+          >
+            Download Full Menu
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- 1. Shop the Look (Curated Products) -->
+    <section class="py-32 bg-[#FDFDFD]">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+          <div class="lg:col-span-4">
+            <span
+              class="text-gold text-[10px] tracking-[0.4em] uppercase block mb-6"
+              >The Boutique</span
+            >
+            <h2 class="font-serif italic text-5xl mb-8">
+              Curated <br />
+              Essentials
+            </h2>
+            <p class="text-gray-500 font-light text-sm leading-relaxed mb-8">
+              Bring the Maison Behkana experience to your home. A handpicked
+              selection of rare oils and exclusive scents used in our rituals.
+            </p>
+            <p
+              class="font-cairo text-sm text-black border-r-2 border-gold pr-4 mb-10"
+            >
+              منتجاتنا المختارة بعناية لتكمل روتين جمالك في المنزل.
+            </p>
+            <a
+              href="#"
+              class="text-[10px] tracking-[0.4em] uppercase font-bold border-b border-black pb-2"
+              >View Boutique</a
+            >
+          </div>
+
+          <div class="lg:col-span-8 grid grid-cols-2 gap-8">
+            <div class="text-center group">
+              <div class="bg-cream p-12 mb-6 overflow-hidden relative">
+                <img
+                  src="https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&q=80&w=600"
+                  class="w-full h-80 object-contain group-hover:scale-110 transition-transform duration-700"
+                />
+              </div>
+              <h4 class="font-serif italic text-xl">L'Huile Rare</h4>
+              <p class="text-[9px] tracking-widest text-gold uppercase mt-2">
+                Signature Hair Oil
+              </p>
+            </div>
+            <div class="text-center group pt-12">
+              <div class="bg-cream p-12 mb-6 overflow-hidden relative">
+                <img
+                  src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&q=80&w=600"
+                  class="w-full h-80 object-contain group-hover:scale-110 transition-transform duration-700"
+                  class="w-full h-80 object-contain group-hover:scale-110 transition-transform duration-700"
+                />
+              </div>
+              <h4 class="font-serif italic text-xl">Amber Silk</h4>
+              <p class="text-[9px] tracking-widest text-gold uppercase mt-2">
+                Body Ritual Cream
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Gift an Experience (The Gift Card) -->
+    <section class="py-32 bg-black text-white overflow-hidden relative">
+      <div class="absolute inset-0 opacity-20">
+        <img
+          src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&q=80&w=1600"
+          class="w-full h-full object-cover"
+        />
+      </div>
+      <div class="max-w-5xl mx-auto px-6 relative z-10 text-center">
+        <h2 class="font-serif italic text-5xl md:text-7xl mb-8">
+          Gift an Experience
+        </h2>
+        <p class="font-cairo text-xl mb-12 text-gold/80">
+          أهدي من تحبين لحظات لا تُنسى من الدلال
+        </p>
+        <div class="inline-block p-1 border border-gold/30">
+          <div class="border border-gold/50 px-12 py-16 text-center">
+            <p class="font-serif text-2xl tracking-[0.2em] mb-4">
+              ANA BEHKANA
+            </p>
+            <p class="text-[10px] tracking-[0.5em] uppercase text-gold mb-10">
+              Exclusive Invitation
+            </p>
+            <a
+              href="#"
+              class="bg-gold text-black px-10 py-4 text-[10px] tracking-[0.3em] uppercase font-bold hover:bg-white transition-colors"
+              >Purchase Gift Card</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. House Guidelines (Etiquette) -->
+    <section class="py-32 bg-[#F9F7F2]">
+      <div class="max-w-4xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <span
+            class="text-gold text-[10px] tracking-[0.5em] uppercase block mb-4"
+            >Our Philosophy</span
+          >
+          <h2 class="font-serif italic text-5xl">House Etiquette</h2>
+        </div>
+
+        <div class="space-y-12">
+          <div
+            class="flex flex-col md:flex-row justify-between items-start border-b border-black/5 pb-8"
+          >
+            <span class="font-serif italic text-2xl text-gold">01</span>
+            <div class="md:w-3/4">
+              <h4 class="font-bold text-[10px] tracking-widest uppercase mb-2">
+                Sanctuary of Silence
+              </h4>
+              <p class="text-gray-500 text-xs font-light leading-relaxed">
+                To preserve the peaceful atmosphere, we kindly ask you to keep
+                your mobile devices on silent mode.
+              </p>
+              <p class="font-cairo text-sm mt-2 text-black/70">
+                نرجو من ضيفاتنا الالتزام بالهدوء التام لضمان تجربة استرخاء
+                مثالية.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="flex flex-col md:flex-row justify-between items-start border-b border-black/5 pb-8"
+          >
+            <span class="font-serif italic text-2xl text-gold">02</span>
+            <div class="md:w-3/4">
+              <h4 class="font-bold text-[10px] tracking-widest uppercase mb-2">
+                The Art of Time
+              </h4>
+              <p class="text-gray-500 text-xs font-light leading-relaxed">
+                Arriving 15 minutes before your ritual allows you to settle in
+                and enjoy our welcoming tea.
+              </p>
+              <p class="font-cairo text-sm mt-2 text-black/70">
+                الحضور قبل الموعد بـ 15 دقيقة يمنحكِ فرصة الاستمتاع بضيافتنا
+                الخاصة.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-col md:flex-row justify-between items-start">
+            <span class="font-serif italic text-2xl text-gold">03</span>
+            <div class="md:w-3/4">
+              <h4 class="font-bold text-[10px] tracking-widest uppercase mb-2">
+                Privacy First
+              </h4>
+              <p class="text-gray-500 text-xs font-light leading-relaxed">
+                For the privacy of our guests, professional photography is not
+                permitted within the sanctuary.
+              </p>
+              <p class="font-cairo text-sm mt-2 text-black/70">
+                نعتز بخصوصية ضيفاتنا، لذا نمنع التصوير داخل مرافق الصالون.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Reservation Section (WhatsApp Concierge) -->
+    <section id="booking" class="py-32 bg-white relative overflow-hidden">
+      <div
+        class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center"
+      >
+        <!-- Left Side: Visual -->
+        <div class="relative">
+          <div class="aspect-[4/5] overflow-hidden shadow-2xl">
+            <img
+              src="https://images.pexels.com/photos/6620705/pexels-photo-6620705.jpeg"
+              class="w-full h-full object-cover grayscale"
+            />
+          </div>
+          <div
+            class="absolute -top-10 -left-10 bg-gold/10 backdrop-blur-xl p-12 hidden md:block border border-gold/20"
+          >
+            <p class="font-serif italic text-4xl text-gold">Reservations</p>
+          </div>
+        </div>
+
+        <!-- Right Side: Form -->
+        <div class="space-y-10">
+          <div class="reveal-up">
+            <span
+              class="text-gold text-[10px] tracking-[0.5em] uppercase block mb-4"
+              >The Concierge</span
+            >
+            <h2 class="font-serif italic text-5xl md:text-6xl mb-6">
+              Book Your <br />
+              Moment
+            </h2>
+            <p class="font-cairo text-gray-500 text-sm mb-10">
+              اختاري خدمتك المفضلة وسيقوم فريقنا بتنسيق موعدك عبر الواتساب
+              فوراً.
+            </p>
+          </div>
+
+          <div class="space-y-6">
+            <!-- Service Selection -->
+            <div>
+              <label
+                class="text-[10px] tracking-[0.3em] uppercase text-gray-400 block mb-4"
+                >Select Ritual</label
+              >
+              <select
+                id="serviceSelect"
+                class="w-full bg-transparent border-b border-black py-4 font-serif italic text-xl focus:outline-none focus:border-gold transition"
+              >
+                <option value="Moroccan Gold Ritual">
+                  Moroccan Gold Ritual
+                </option>
+                <option value="Hair Engineering & Styling">
+                  Hair Engineering & Styling
+                </option>
+                <option value="Sculpt & Glow Facial">
+                  Sculpt & Glow Facial
+                </option>
+                <option value="Full Day Sanctuary Package">
+                  Full Day Sanctuary Package
+                </option>
+              </select>
+            </div>
+
+            <!-- Name Input -->
+            <div>
+              <label
+                class="text-[10px] tracking-[0.3em] uppercase text-gray-400 block mb-4"
+                >Your Name</label
+              >
+              <input
+                type="text"
+                id="userName"
+                placeholder="Name | الاسم"
+                class="w-full bg-transparent border-b border-black py-4 font-cairo text-sm focus:outline-none focus:border-gold transition"
+              />
+            </div>
+
+            <div class="pt-10">
+              <button
+                onclick="sendWhatsApp()"
+                class="group relative w-full bg-black text-white py-6 px-10 text-[10px] tracking-[0.5em] uppercase overflow-hidden hover:bg-gold transition-colors duration-500"
+              >
+                <span class="relative z-10"
+                  >Request Reservation via WhatsApp</span
+                >
+              </button>
+            </div>
+
+            <p
+              class="text-[8px] text-center text-gray-400 tracking-[0.2em] uppercase"
+            >
+              Private & Confidential Service
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      function sendWhatsApp() {
+        const phone = "9665XXXXXXXX"; // ضع رقمك هنا
+        const service = document.getElementById("serviceSelect").value;
+        const name = document.getElementById("userName").value || "Guest";
+
+        // رسالة واتساب احترافية
+        const message =
+          `Hello Maison Behkana,%0A%0A` +
+          `I would like to request a reservation for:%0A` +
+          `*Ritual:* ${service}%0A` +
+          `*Name:* ${name}%0A%0A` +
+          `Please let me know the available time slots.`;
+
+        window.open(`https://wa.me/${phone}?text=${message}`, "_blank");
+      }
+    </script>
+    <script>
+      function sendWhatsApp() {
+        // رقم الواتساب الخاص بك
+        const phone = "966549472114";
+
+        // جلب البيانات من النموذج
+        const service = document.getElementById("serviceSelect").value;
+        const name = document.getElementById("userName").value || "Guest";
+
+        // صياغة الرسالة الموجهة لك
+        const message =
+          `Hello Maison Behkana Concierge,%0A%0A` +
+          `I am interested in booking a luxury ritual at your sanctuary.%0A%0A` +
+          `*Selected Ritual:* ${service}%0A` +
+          `*Guest Name:* ${name}%0A%0A` +
+          `Please confirm the available slots for this week. Thank you.`;
+
+        // فتح الرابط في نافذة جديدة
+        window.open(`https://wa.me/${phone}?text=${message}`, "_blank");
+      }
+
+      // إضافة حركة بسيطة عند التمرير (Reveal Animation)
+      window.addEventListener("load", () => {
+        document.body.classList.add("loaded");
+      });
+    </script>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white pt-32 pb-10 px-6 overflow-hidden">
+      <div class="max-w-7xl mx-auto relative">
+        <div
+          class="font-arabic absolute top-[-50px] left-[-20px] text-[15vw] opacity-5 text-white pointer-events-none"
+        >
+          بهكانا
+        </div>
+        <div
+          class="grid grid-cols-1 md:grid-cols-4 gap-12 relative z-10 border-b border-white/10 pb-20"
+        >
+          <div class="col-span-2">
+            <h4 class="font-serif italic text-4xl mb-6">M. Behkana</h4>
+            <p
+              class="text-gray-500 text-[10px] tracking-[0.4em] uppercase leading-loose max-w-sm"
+            >
+              Riyadh's most exclusive ritualistic salon experience.
+            </p>
+          </div>
+          <div>
+            <h5 class="text-gold text-[10px] tracking-[0.4em] uppercase mb-8">
+              Location
+            </h5>
+            <p class="text-xs font-light text-gray-400">
+              Olaya District, Riyadh, KSA
+            </p>
+          </div>
+          <div>
+            <h5 class="text-gold text-[10px] tracking-[0.4em] uppercase mb-8">
+              Contact
+            </h5>
+            <p class="text-xs font-light text-gray-400">T: +966 5X XXX XXXX</p>
+            <p class="text-xs font-light text-gray-400">E: hello@behkana.com</p>
+          </div>
+        </div>
+        <div
+          class="mt-12 flex flex-col md:flex-row justify-between items-center text-[8px] tracking-[0.5em] text-gray-600 uppercase gap-6"
+        >
+          <p>&copy; 2026 Maison Behkana. All Rights Reserved.</p>
+          <div class="flex gap-8">
+            <a href="#">Instagram</a>
+            <a href="#">Snapchat</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
